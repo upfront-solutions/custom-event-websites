@@ -522,3 +522,72 @@ a.ex:hover{border-color:var(--line-2);box-shadow:0 1px 2px rgba(23,23,23,.04),0 
 .ex-intro a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line-2);
   text-underline-offset:3px}
 .ex-intro a:hover{text-decoration-color:var(--ink)}
+
+/* ============================================================ pricing: base plus add-ons */
+.base-wrap{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);
+  gap:clamp(22px,3vw,40px);align-items:stretch}
+.base-wrap > *{min-width:0}
+
+.base-card{background:var(--ink);border-color:var(--ink);color:#fff;position:relative}
+.base-card .tier-for{color:var(--on-ink)}
+.base-card li{color:#EDEBE6}
+.base-card .tick{color:#fff}
+.base-card .tier-meta{color:var(--on-ink);border-top-color:#333}
+
+.incl{background:var(--white);border:1px solid var(--line);border-radius:22px;
+  padding:32px 28px 30px;display:flex;flex-direction:column}
+.incl h3{font-size:20px;font-weight:600;letter-spacing:-.03em;margin:0 0 10px}
+.incl p{font-size:15.5px;color:var(--muted);line-height:1.55;margin:0 0 20px;max-width:52ch}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:9px}
+.chips li{font-size:14.5px;color:var(--ink);background:var(--paper);
+  border:1px solid var(--line-2);border-radius:999px;padding:8px 15px;line-height:1.3}
+.incl .fine{font-size:14.5px;color:var(--soft);margin:20px 0 0;max-width:54ch}
+
+.addons{margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line);
+  padding-top:clamp(32px,4vw,48px)}
+.addons-head{font-size:clamp(1.5rem,3vw,2rem);font-weight:600;letter-spacing:-.035em;margin:0 0 8px}
+.addons-sub{font-size:16.5px;color:var(--muted);margin:0 0 clamp(28px,3.4vw,40px);max-width:58ch}
+.addon-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+  gap:clamp(24px,3vw,40px)}
+.addon-group h4{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--soft);margin:0 0 6px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.addon-group dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:0 16px}
+.addon-group dt,.addon-group dd{display:flex;align-self:stretch;padding:14px 0;
+  border-bottom:1px solid var(--line);font-size:16px;line-height:1.45;color:var(--ink)}
+.addon-group dt{align-items:flex-start}
+.addon-group dd{margin:0;font-weight:600;justify-content:flex-end;align-items:flex-start;
+  white-space:nowrap;font-variant-numeric:tabular-nums}
+
+@media (max-width:900px){
+  .base-wrap{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .chips li{font-size:14px;padding:7px 13px}
+  .addon-group dt,.addon-group dd{font-size:15.5px;padding:12px 0}
+}
+
+/* ============================================================ partner split */
+.partner-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4.5vw,64px);
+  align-items:center}
+.partner-grid > *{min-width:0}
+.partner-shot{margin:0;border-radius:24px;overflow:hidden;background:var(--line);
+  aspect-ratio:3/2}
+.partner-shot img{width:100%;height:100%;object-fit:cover;display:block}
+.partner-copy h2{font-size:clamp(1.9rem,3.9vw,2.9rem);line-height:1.08;letter-spacing:-.035em;margin:0}
+.partner-copy .lede{margin-top:18px}
+
+/* second button on the dark base card */
+.btn--ghost-on{background:transparent;color:#fff;border-color:#4a4a4a}
+.btn--ghost-on:hover{background:#fff;color:var(--ink);border-color:#fff}
+.base-card .btn + .btn{margin-top:10px}
+.incl-cta{align-self:flex-start;margin-top:22px}
+
+@media (max-width:860px){
+  .partner-grid{grid-template-columns:1fr;gap:26px}
+  .partner-shot{aspect-ratio:16/10}
+  .incl-cta{align-self:stretch;justify-content:center}
+}
+
+/* buttons that carry an icon */
+.btn svg{width:16px;height:16px;flex:none}
+.incl-cta{width:auto}
