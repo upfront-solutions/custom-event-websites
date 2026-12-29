@@ -469,6 +469,10 @@ a.ex:hover{border-color:var(--line-2);box-shadow:0 1px 2px rgba(23,23,23,.04),0 
   border-radius:20px;padding:clamp(24px,3vw,32px);text-decoration:none;color:inherit;
   transition:transform .2s var(--ease),box-shadow .2s ease,border-color .2s ease}
 .post-card:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(23,23,23,.07);border-color:var(--line-2)}
+.post-card .thumb{margin:calc(-1 * clamp(24px,3vw,32px)) calc(-1 * clamp(24px,3vw,32px)) 22px;
+  aspect-ratio:3/2;overflow:hidden;border-radius:19px 19px 0 0;background:var(--line)}
+.post-card .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s var(--ease)}
+.post-card:hover .thumb img{transform:scale(1.03)}
 .post-card .k{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
   color:var(--soft);margin:0 0 12px}
 .post-card h2{font-size:1.3rem;line-height:1.26;letter-spacing:-.025em;margin:0 0 10px;color:var(--ink)}
