@@ -50,7 +50,7 @@ The home page box is a three-step flow, so it posts JSON with `fetch` rather tha
 
 The planner and vendor forms use plain `<form action="..." method="POST">` with JavaScript layered on top. With JS the submission happens in the background and the form swaps to a thank-you. Without JS, the browser posts normally and Formspree shows its own confirmation page. Either way the message gets through.
 
-If Formspree ever returns an error, the form stays filled in and shows a line pointing at `hello@customeventwebsites.com`, so nobody loses what they typed.
+If Formspree ever returns an error, the form stays filled in and shows a line pointing at `info@customeventwebsites.com`, so nobody loses what they typed.
 
 I used plain `fetch` rather than the `@formspree/ajax` library. The library mainly provides form state and validation wiring, which these pages already have, and skipping it avoids loading a script from `unpkg` on every page view.
 
